@@ -14,3 +14,6 @@ great example of web audio standard. a web based sound looper (also an iPhone ap
 
 ###[Giphy](http://giphy.com/)
 A image searcher, but for animated gifs! Search by keyword and "feel". You can even use the giphy addons in messenger to send them!
+
+###[Cookie Clicker](http://orteil.dashnet.org/cookieclicker/)
+A cool networked javascript game. It's a very cool time waster :P 
