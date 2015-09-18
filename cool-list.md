@@ -11,3 +11,6 @@ a youtube gateway site that navigates youtube videos base on year
 ###[Super Looper](http://superlooper.universlabs.co.uk)
 great example of web audio standard. a web based sound looper (also an iPhone app).
 
+
+###[Giphy](http://giphy.com/)
+A image searcher, but for animated gifs! Search by keyword and "feel". You can even use the giphy addons in messenger to send them!
