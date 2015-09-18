@@ -8,8 +8,5 @@ Hopefully we will end up with a list of inspiration which we can reference well 
 
 ---
 
-# Links
 
-##[commodify us](http://commodify.us)
-a site that (re)empowers users by giving them control of their Facebook data.
 
