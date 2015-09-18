@@ -20,3 +20,6 @@ A cool networked javascript game. It's a very cool time waster :P
 
 ###[A Way to Go](http://a-way-to-go.com/)
 A web-based video game. My explanation wont do it justice. You'll just have to try it out! -jonahsan
+
+###[Raindrop.io](https://raindrop.io/)
+Great bookmarking solution for Chrome, Android, and soon iPhone. Perfect for saving/organizing design inspiration, really quickly (jackkoppa)
