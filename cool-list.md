@@ -1,5 +1,13 @@
-#Cool list
+Cool list
+========
 
 Examples of creative and fun deployments on the web. These sites push the boundaries of what can be done on the web or create unusually engaging experiences use common technologies.
 
+#Links
+
+##[Nostalgia Machine](http://thenostalgiamachine.com)
+a youtube gateway site that navigates youtube videos base on year
+
+##[Super Looper](http://superlooper.universlabs.co.uk)
+great example of web audio standard. a web based sound looper (also an iPhone app).
 
