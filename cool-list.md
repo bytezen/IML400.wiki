@@ -19,4 +19,4 @@ A image searcher, but for animated gifs! Search by keyword and "feel". You can e
 A cool networked javascript game. It's a very cool time waster :P 
 
 ###[A Way to Go](http://a-way-to-go.com/)
-A web-based video game. My explanation wont do it justice. You'll just have to try it out!
+A web-based video game. My explanation wont do it justice. You'll just have to try it out! -jonahsan
