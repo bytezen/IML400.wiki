@@ -23,3 +23,6 @@ A web-based video game. My explanation wont do it justice. You'll just have to t
 
 ###[Raindrop.io](https://raindrop.io/)
 Great bookmarking solution for Chrome, Android, and soon iPhone. Perfect for saving/organizing design inspiration, really quickly (jackkoppa)
+
+###[Google Feud](http://www.googlefeud.com/)
+An online game that challenges you to guess how Google autocompletes popular searches. (enmolina)
