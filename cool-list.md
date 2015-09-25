@@ -26,3 +26,6 @@ Great bookmarking solution for Chrome, Android, and soon iPhone. Perfect for sav
 
 ###[Google Feud](http://www.googlefeud.com/)
 An online game that challenges you to guess how Google autocompletes popular searches. (enmolina)
+
+###[Reddit](https://www.reddit.com)
+A wiki that connects people with similar interest to connect together. Great if you love gaming :)
