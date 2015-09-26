@@ -7,3 +7,6 @@ A list of sites that challenge, exploit and use web technologies in ways that en
 
 ###[commodify us](http://commodify.us)
 a site that (re)empowers users by giving them control of their Facebook data.
+
+###[Citizen Ex](http://citizen-ex.com/)
+"Your Algorithmic Citizenship is how you appear to the internet, as a collection of data extending across many nations, with a different citizenship and different rights in every place."
