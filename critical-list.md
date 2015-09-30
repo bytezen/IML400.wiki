@@ -10,3 +10,6 @@ a site that (re)empowers users by giving them control of their Facebook data.
 
 ###[Citizen Ex](http://citizen-ex.com/)
 "Your Algorithmic Citizenship is how you appear to the internet, as a collection of data extending across many nations, with a different citizenship and different rights in every place."
+
+###[In Media Res](http://mediacommons.futureofthebook.org/imr/)
+A site dedicated to experimenting with collaborative, multi-modal forms of online scholarship, and to promote an online dialogue amongst scholars and the public about contemporary approaches to studying media. Each weekday, a different scholar curates a 30-second to 3-minute video clip/visual image slideshow. (enmolina)
