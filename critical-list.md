@@ -15,4 +15,4 @@ a site that (re)empowers users by giving them control of their Facebook data.
 A site dedicated to experimenting with collaborative, multi-modal forms of online scholarship, and to promote an online dialogue amongst scholars and the public about contemporary approaches to studying media. Each weekday, a different scholar curates a 30-second to 3-minute video clip/visual image slideshow. (enmolina)
 
 ###[What Is Code?](http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
-Spectacularly written 38,000 word piece that attempts to answer "What is code?"
+Spectacularly written 38,000 word Bloomberg piece that attempts to answer "What is code?" Reading more like a novella than an article, the piece is about 72 pages long and garnered considerable attention when it was published this past summer. (Kevin)
