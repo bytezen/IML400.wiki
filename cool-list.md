@@ -41,3 +41,6 @@ A documentary about a father's quest to immortalize his dying son in a video gam
 
 ###[Do Not Touch](http://donottouch.org)
 A crowd sourced music video from the wonderfully ingenious design studio [Moniker](http://studiomoniker.com/). Read more about the making of the video here: [About Do Not Touch](http://studiomoniker.com/projects/do-not-touch)(rhazes)
+
+###[Paletton](http://paletton.com/)
+A useful color picker with lots of customizability (from rhazes)
