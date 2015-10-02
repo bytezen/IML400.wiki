@@ -26,7 +26,7 @@ This is an interesting tool for looking at racial distribution across the US acc
 Great blog posts on many fronts. One, provides a clear example of the power of social graph data. Two, explains linear algebra in the most clear terms that I have encountered. Three, a very compelling data narrative.
 
 ###[Papers Please](http://papersplea.se/)
-#Posted by Jonathan Fudem
+#####Posted by Jonathan Fudem
 This award-winning "Dystopian Document Thriller" immerse you in life of a border checkpoint document checker in a fictional communist country from 1982. The game tests your empathy, social, political and personal values as you make choices to whether to accept bribes, keep your head down and take care of your family, ruthlessly detain immigrants for the slightest of violations or take part in underground revolts. It's also surprisingly fun and exciting to play. The link in the title takes you to the official website but you can download a [free beta here](http://dukope.com/). 
 
-#Glory to Arstotzka!
+####Glory to Arstotzka!
