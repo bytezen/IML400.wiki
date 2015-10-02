@@ -35,3 +35,6 @@ Backwards Google
 
 ###[Inside Abbey Road](https://insideabbeyroad.withgoogle.com/en)
 A highly interactive site by Google, which allows users to step into the Abbey Road Studios. (enmolina)
+
+###[Thank You For Playing](http://motherboard.vice.com/read/thank-you-for-playing)
+A documentary about a father's quest to immortalize his dying son in a video game. (Kevin)
