@@ -32,4 +32,5 @@ This award-winning "Dystopian Document Thriller" immerses you in the life of a b
 ####Glory to Arstotzka!
 
 ###[Superintelligence: Paths, Dangers, Strategies](https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies)
+
 (Kevin)
