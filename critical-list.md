@@ -16,3 +16,11 @@ A site dedicated to experimenting with collaborative, multi-modal forms of onlin
 
 ###[What Is Code?](http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 Spectacularly written 38,000 word Bloomberg piece that attempts to answer "What is code?" Reading more like a novella than an article, the piece is about 72 pages long and garnered considerable attention when it was published this past summer. (Kevin)
+
+###[Racial Dot Map](http://demographics.coopercenter.org/DotMap/index.html)
+I came across this tool reading the following blog post from Noah Paessel:
+[Plymouth County Racial Distribution](http://paessel.com/blog/2014/09/11/visualize-plymouth-county-racism.html)
+This is an interesting tool for looking at racial distribution across the US according to the 2010 Census. In the blog post Noah observes a compelling visual finding...
+
+###[Using Metadata to Find Paul Revere](http://kieranhealy.org/blog/archives/2013/06/09/using-metadata-to-find-paul-revere/)
+Great blog posts on many fronts. One, provides a clear example of the power of social graph data. Two, explains linear algebra in the most clear terms that I have encountered. Three, a very compelling data narrative.
