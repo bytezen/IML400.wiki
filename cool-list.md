@@ -44,3 +44,6 @@ A crowd sourced music video from the wonderfully ingenious design studio [Monike
 
 ###[Paletton](http://paletton.com/)
 A useful color picker with lots of customizability (from rhazes)
+
+###[Airpnp](http://www.airpnp.co/)
+Similar to Airbnb, Airpnp gives users access to private restrooms around the world. Most restroom "hosts" charge about $5 for a visit to their personal restrooms. Yes, this is a real thing. (enmolina)
