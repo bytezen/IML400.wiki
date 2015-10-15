@@ -51,5 +51,3 @@ Similar to Airbnb, Airpnp gives users access to private restrooms around the wor
 ##[Rap Lyrics as Graphs](http://jamphat.com/rap/)
 See your favorite raps as math. (from Rhazes)
 
-##[Floating Shiny Knot](http://www.clicktorelease.com/code/streetViewReflectionMapping/#35.67120372775569,139.77167914398797)
-A creative use of the Google Maps API, this site allows viewers to visit a location via Street View. A reflective shiny knot hovers on the map, distorting the world around it in its mercury-like mirror. (enmolina)
