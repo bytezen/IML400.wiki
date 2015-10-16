@@ -1,9 +1,7 @@
 ## Full Screen P5js
 This P5js code will set your canvas to be full screen on setup(). The second function will resize your canvas every time the browser window size or device orientation (portrait / landscape) changes.
 
-    `<div></div>`
-
-`function setup() {
+    `function setup() {
     createCanvas(windowWidth, windowHeight);
 }
 
