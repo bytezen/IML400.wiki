@@ -46,3 +46,7 @@ A project from The Archive.org team to build a javascript port of the MESS emula
 
 ### Ermahgerd
 Finding the face behind the meme: [Ermahgerd Girl](http://www.vanityfair.com/culture/2015/10/ermahgerd-girl-true-story)... and for you @KV: [Ermagherd App](http://ermahgerd.jmillerdesign.com/#!/translate)
+
+###[We ruined the Web](https://www.washingtonpost.com/news/the-switch/wp/2015/10/15/amid-the-adblockalypse-advertisers-apologize-for-messing-up-the-web/) 
+
+An article about how web advertisers made the mobile internet too battery and data heavy, and how they are fixing it. 
