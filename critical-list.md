@@ -43,3 +43,6 @@ Feed is an intelligent property rights and payments platform that uses top digit
 
 ###[The Internet Arcade](https://archive.org/details/internetarcade)
 A project from The Archive.org team to build a javascript port of the MESS emulator, [JSMESS](http://www.archiveteam.org/index.php?title=Javascript_Mess). Video games are an important part of computer history and media art history. This project brings video games in their native platforms onto the transmedia platform that is the modern web browser.
+
+### Ermahgerd
+Finding the face behind the meme: [Ermahgerd Girl](http://www.vanityfair.com/culture/2015/10/ermahgerd-girl-true-story)... and for you @KV: [Ermagherd App](http://ermahgerd.jmillerdesign.com/#!/translate)
