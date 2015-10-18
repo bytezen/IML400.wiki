@@ -57,3 +57,5 @@ An interactive film by [Chris Milk](https://en.wikipedia.org/wiki/Chris_Milk) fo
 ###[Snow Fall NYT Article](http://www.nytimes.com/projects/2012/snow-fall/#/?part=tunnel-creek)
 Immersive, dynamic article from the New York Times. (Kevin)
 
+###["Gamelife" Interactive Promotion](http://www.theparisreview.org/blog/gamelife/)
+Michael W. Clune's memoir about growing up with videogames in the 1980s. Publisher Farrar, Straus and Giroux and literary magazine The Paris Review produced a very cool bit of interactive promotion for the book. (Kevin)
