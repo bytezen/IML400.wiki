@@ -62,3 +62,6 @@ Michael W. Clune's memoir about growing up with videogames in the 1980s. Publish
 
 ###[OMM Experience](http://ommexperience.com/)
 An interactive audio visual web experience that I stumbled upon while browsing examples on the D3 site. It is beautifully designed and explores the meaning of creativity through user engagement. (enmolina)
+
+###[Areas](http://www.kongregate.com/games/ridiculous/areas)
+A super (old) and simple game from 2007. No clicking, 99% text free. All visual instructions and comes with a great soundtrack. 
