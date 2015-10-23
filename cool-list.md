@@ -65,3 +65,6 @@ An interactive audio visual web experience that I stumbled upon while browsing e
 
 ###[Areas](http://www.kongregate.com/games/ridiculous/areas)
 A super (old) and simple game from 2007. No clicking, 99% text free. All visual instructions and comes with a great soundtrack. 
+
+###[Lego Combination Safe](https://www.youtube.com/watch?v=H8z0f7kPQEw)
+A working combination vault made entirely out of Legos. This post was inspired by the mechanical examples show in class on 10/17. 
