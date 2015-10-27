@@ -68,3 +68,6 @@ A super (old) and simple game from 2007. No clicking, 99% text free. All visual 
 
 ###[Lego Combination Safe](https://www.youtube.com/watch?v=H8z0f7kPQEw)
 A working combination vault made entirely out of Legos. This post was inspired by the mechanical examples shown in class on 10/17. 
+
+###[Donald Trump Chrome Extension](https://chrome.google.com/webstore/detail/your-drunk-uncle-at-thank/gojllilppggaoimmobeddlhafeijfigh)
+This Google Chrome extension will substitute "Donald Trump" with "your drunk uncle at Thanksgiving" on any webpage you visit. (enmolina)
