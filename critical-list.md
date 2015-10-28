@@ -50,3 +50,6 @@ Finding the face behind the meme: [Ermahgerd Girl](http://www.vanityfair.com/cul
 ###[We ruined the Web](https://www.washingtonpost.com/news/the-switch/wp/2015/10/15/amid-the-adblockalypse-advertisers-apologize-for-messing-up-the-web/) 
 
 An article about how web advertisers made the mobile internet too battery and data heavy, and how they are fixing it. 
+
+###[Senate Passes CISA Bill](http://www.wired.com/2015/10/cisa-cybersecurity-information-sharing-act-passes-senate-vote-with-privacy-flaws/)
+The Senate just passed the Cybersecurity Information Sharing Act (CISA), a bill that the tech industry largely hates, by a vote of 74 to 21. (enmolina)
