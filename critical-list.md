@@ -68,3 +68,5 @@ On the eve of CISA, The EU has passed a resolution encouraging member state parl
 [vaiavanti](http://www.vaiavanti.com/)
 
 [New Hive -- Platform for net art](http://newhive.com/)
+
+###[Postmodern Essay Generator](http://www.elsewhere.org/journal/pomo/)
