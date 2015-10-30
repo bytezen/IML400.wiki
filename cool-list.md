@@ -80,3 +80,6 @@ turn of you wifi card, open google chrome and press space bar. Enjoy!
 
 ###[Enter Konami code here](http://www.designologue.com/mint/)
 look at the bottom right for a surprise :)
+
+###[SMBC Comic](http://www.smbc-comics.com/?id=2535)
+What happens when you use all 70 of those simulation API's
