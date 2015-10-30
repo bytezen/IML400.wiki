@@ -86,3 +86,6 @@ look at the bottom right for a surprise :)
 
 ###[SMBC Comic](http://www.smbc-comics.com/?id=2535)
 What happens when you use all 70 of those simulation API's
+
+###[Hapland](http://foon.uk/farcade/hapland/)
+A point and click adventure game. Try to find a way to open the portal! DO NOT SEARCH FOR WALKTHROUGHS!
