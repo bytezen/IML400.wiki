@@ -62,7 +62,9 @@ On the eve of CISA, The EU has passed a resolution encouraging member state parl
 ###Net Art Websites
 
 [Smoke in Mirrors](http://smokeinmirrors.net/): URL sold for $5,000
+
 [Soft Slow](http://www.softslow.com/)
+
 [vaiavanti](http://www.vaiavanti.com/)
 
 [New Hive -- Platform for net art](http://newhive.com/)
