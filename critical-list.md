@@ -53,3 +53,6 @@ An article about how web advertisers made the mobile internet too battery and da
 
 ###[Senate Passes CISA Bill](http://www.wired.com/2015/10/cisa-cybersecurity-information-sharing-act-passes-senate-vote-with-privacy-flaws/)
 The Senate just passed the Cybersecurity Information Sharing Act (CISA), a bill that the tech industry largely hates, by a vote of 74 to 21. (enmolina)
+
+###[EU Shows Snowden Some Love](http://www.europarl.europa.eu/news/en/news-room/content/20151022IPR98818/html/Mass-surveillance-EU-citizens%27-rights-still-in-danger-says-Parliament)
+On the eve of CISA, The EU has passed a resolution encouraging member state parliaments to grant civil rights asylum to NSA whistleblower Edward Snowden. It's not all doom and gloom in the universe, not yet. (jfudem)
