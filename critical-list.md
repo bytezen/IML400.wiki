@@ -58,3 +58,7 @@ The Senate just passed the Cybersecurity Information Sharing Act (CISA), a bill 
 On the eve of CISA, The EU has passed a resolution encouraging member state parliaments to grant civil rights asylum to NSA whistleblower Edward Snowden. It's not all doom and gloom in the universe, not yet. (jfudem)
 
 ### [Coding and Poetry](http://www.wired.com/2013/04/code/)
+
+###[Smoke in Mirrors](http://smokeinmirrors.net/)
+
+URL sold for $5,000
