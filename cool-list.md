@@ -76,7 +76,10 @@ This Google Chrome extension will substitute "your drunk uncle at Thanksgiving" 
 One of the first (successful) Kickstarter games. It's a monument to great UI design, allowing the user to do a lot of things without a lot of visual clutter. It also has a ton of features that are super easy to pick up and explore. 
 
 ### Google Chrome game
-turn of you wifi card, open google chrome and press space bar. Enjoy!
+1. turn of you wifi card
+2. open google chrome 
+3. press space bar and...
+4. Enjoy!
 
 ###[Enter Konami code here](http://www.designologue.com/mint/)
 look at the bottom right for a surprise :)
