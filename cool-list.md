@@ -77,3 +77,6 @@ One of the first (successful) Kickstarter games. It's a monument to great UI des
 
 ### Google Chrome game
 turn of you wifi card, open google chrome and press space bar. Enjoy!
+
+###[Enter Konami code here](http://www.designologue.com/mint/)
+look at the bottom right for a surprise :)
