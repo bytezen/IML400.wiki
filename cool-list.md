@@ -71,3 +71,6 @@ A working combination vault made entirely out of Legos. This post was inspired b
 
 ###[Donald Trump Chrome Extension](https://chrome.google.com/webstore/detail/your-drunk-uncle-at-thank/gojllilppggaoimmobeddlhafeijfigh)
 This Google Chrome extension will substitute "Donald Trump" with "your drunk uncle at Thanksgiving" on any webpage you visit. (enmolina)
+
+###[FTL: Faster Than Light](https://www.kickstarter.com/projects/64409699/ftl-faster-than-light)
+One of the first (successful) Kickstarter games. It's a monument to great UI design, allowing the user to do a lot of things without a lot of visual clutter. It also has a ton of features that are super easy to pick up and explore. 
