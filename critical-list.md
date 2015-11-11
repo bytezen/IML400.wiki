@@ -73,3 +73,7 @@ On the eve of CISA, The EU has passed a resolution encouraging member state parl
 
 ###[Hollow](http://hollowdocumentary.com/)
 Parallax documentary from Kevin
+
+### Undermining Web Business model
+A browser tool by artist Daniel Howe that automatically clicks every blocked ad on your page.
+http://dhowe.github.io/AdNauseam/
