@@ -104,3 +104,6 @@ Motherfucking placeholder text motherfucker! (I can say this, cause I'm just quo
 
 ###[WebVR Tumblr](http://webglvr.tumblr.com/)
 Awesome resource filled with WebVR experiments.
+
+### Processing Fashion
+Processing Foundation fundraiser and "cool"? nerd-generative-art fashion
