@@ -77,3 +77,5 @@ Parallax documentary from Kevin
 ### Undermining Web Business model
 A browser tool by artist Daniel Howe that automatically clicks every blocked ad on your page.
 http://dhowe.github.io/AdNauseam/
+
+###[I Turned Off JavaScript for a Whole Week and It Was Glorious](http://www.wired.com/2015/11/i-turned-off-javascript-for-a-whole-week-and-it-was-glorious/)
