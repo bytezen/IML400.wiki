@@ -107,3 +107,6 @@ Awesome resource filled with WebVR experiments.
 
 ### Processing Fashion
 Processing Foundation fundraiser and "cool"? nerd-generative-art fashion
+
+### Samsung Gear and WebVR
+http://techcrunch.com/2015/12/01/samsung-launches-web-browser-for-gear-vr/
