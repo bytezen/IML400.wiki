@@ -4,4 +4,4 @@
 
 ## Archive
 * [cool list.2015](https://github.com/bytezen/IML400/wiki/cool-list-2015f)
-* [critical list.2015](https://github.com/bytezen/IML400/wiki/cool-list-2015f)
+* [critical list.2015](https://github.com/bytezen/IML400/wiki/critical-list-2015f)
