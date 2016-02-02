@@ -5,4 +5,6 @@ Examples of creative and fun deployments on the web. These sites push the bounda
 
 Links
 =========
-##http://www.smoothware.com/danny/woodenmirrormov.html
+##Wooden Mirror
+[wooden mirror](http://www.smoothware.com/danny/woodenmirrormov.html)
+(_mpkoz_)
