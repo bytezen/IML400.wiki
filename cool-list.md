@@ -6,6 +6,6 @@ Examples of creative and fun deployments on the web. These sites push the bounda
 Links
 =========
 ##Wooden Mirror
-A really cool interactive project from the late 90's I think.
+A really cool interactive project from the late 90's.
 [wooden mirror](http://www.smoothware.com/danny/woodenmirrormov.html)
 (_mpkoz_)
