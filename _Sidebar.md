@@ -1,6 +1,6 @@
 ## Instructions
 * [Git Installation](https://github.com/bytezen/IML400/wiki/install-git)
-* [Git Class Tips - Restore Class repo]()
+* [Git Class Tips - Restore Class repo](https://github.com/bytezen/IML400/wiki/Git-Tips---restore-class-repo)
 
 ## Inspiration
 * [cool list](https://github.com/bytezen/IML400/wiki/cool-list)
