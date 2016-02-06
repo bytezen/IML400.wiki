@@ -27,14 +27,17 @@ git rebase -i origin/master
 # this should be the VIM editor if you are on Mac. I am not sure what happens on Windows
 # All you want to do is save this message...Try entering the following:
 
-: #just a colon and press return. The cursor should move to the bottom of the screen
-wq #just type 'wq' and press enter
+# just a ':' and press return. The cursor should move to the bottom of the screen
+:
+
+# type 'wq' and press enter
+wq 
 ```
 
-The issue is that you copied a version of the repository from the server. Since you did that I have made changes and added them to the server. Your local version of the repository is now old and you have made changes. Github then doesn't know how to add the new files that I have added to the server.
+You should now have the changes that I added. If you can't get this to work try the nuclear option below.
 
 
-## Do Over: The easy way to get the class changes:
+## Nuclear: The easy way to get the class changes:
 
 1) Delete the Main class repository. _(This is the bytezen IML400 folder).  
 
