@@ -2,7 +2,7 @@
 Here are some Github tips that may help if you get stuck updating the class repo or any repo. The first option is the "proper" way.  If that doesn't work then there is on harm in downloading a new version of the class repo, described in the second section below. (Note: this only applies because of how we are using the class repository. In a project situation there would be a different course of action, outlined below.)
 
 ## The "Proper" Way
-### If you are interested...
+#### Explanation (If you are interested)
 This situation will arise if you have made changes to the files that you downloaded from the class repository. Here is an example of what has happened:
 1. On Monday in class you downloaded the class repo.  
 
@@ -17,7 +17,19 @@ This situation will arise if you have made changes to the files that you downloa
 * When you try to add the new Github code to your local git it complains because it doesn't want to obliterate what you have done by adding new stuff.
 
 ### The solution
+Enter the following commands (anything after _#_ is a comment. Dont'enter it):
+```
+git checkout master
+git fetch origin master
+git rebase -i origin/master
 
+# another screen is going to come up now..prompting you to enter a message
+# this should be the VIM editor if you are on Mac. I am not sure what happens on Windows
+# All you want to do is save this message...Try entering the following:
+
+: #just a colon and press return. The cursor should move to the bottom of the screen
+wq #just type 'wq' and press enter
+```
 
 The issue is that you copied a version of the repository from the server. Since you did that I have made changes and added them to the server. Your local version of the repository is now old and you have made changes. Github then doesn't know how to add the new files that I have added to the server.
 
