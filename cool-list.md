@@ -10,7 +10,7 @@ A really cool interactive project from the late 90's.
 [wooden mirror](http://www.smoothware.com/danny/woodenmirrormov.html)
 (_mpkoz_)
 
-##Wooden Mirror
-Anyone interested in programming 3D web pages with three.js should check out this site. It is a graphical interface to create custom 3D shapes without knowing javascript in detail. 
-[three.js live editor](http://threejsplaygnd.brangerbriz.net/)
+##Three.js shape creator
+Anyone interested in programming 3D web pages with three.js should check out this site. It is a graphical interface to VISUALLY create custom 3D shapes without knowing javascript in detail. 
+[THREE.JS](http://threejsplaygnd.brangerbriz.net/)
 (_mpkoz_)
